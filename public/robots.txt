@@ -1,0 +1,10 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /account/
+Disallow: /login/
+Disallow: /profile/
+
+Allow: /
+
+Sitemap: https://skinfol.io/sitemap.xml
+Host: skinfol.io
